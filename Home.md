@@ -1,2 +1,1 @@
-Welcome to the Joke wiki!
-![截图](http://pan.baidu.com/s/1kTyECC3)![](http://pan.baidu.com/s/1kTJDx8z)![](http://pan.baidu.com/s/1c07a0QO)![](http://pan.baidu.com/s/1kTk14NH)![](http://pan.baidu.com/s/1sj8BKpJ)
+  
